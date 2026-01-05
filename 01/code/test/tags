@@ -1,0 +1,36 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+Add	gtest/MyProject/CAdder.cpp	/^int CAdder::Add()$/;"	f	class:CAdder
+Add	gtest/MyProject/CAdder.cpp	/^int CAdder::Add(int LeftPod, int RightPod)$/;"	f	class:CAdder
+Add	make/CAdder.cpp	/^int CAdder::Add()$/;"	f	class:CAdder
+Add	make/CAdder.cpp	/^int CAdder::Add(int LeftPod, int RightPod)$/;"	f	class:CAdder
+CADDER_H	gtest/MyProject/CAdder.h	2;"	d
+CADDER_H	make/CAdder.h	2;"	d
+CAdder	gtest/MyProject/CAdder.cpp	/^CAdder::CAdder()$/;"	f	class:CAdder
+CAdder	gtest/MyProject/CAdder.cpp	/^CAdder::CAdder(int LeftPod, int RightPod)$/;"	f	class:CAdder
+CAdder	gtest/MyProject/CAdder.h	/^class CAdder$/;"	c
+CAdder	make/CAdder.cpp	/^CAdder::CAdder()$/;"	f	class:CAdder
+CAdder	make/CAdder.cpp	/^CAdder::CAdder(int LeftPod, int RightPod)$/;"	f	class:CAdder
+CAdder	make/CAdder.h	/^class CAdder$/;"	c
+CreateProcess	GdbMultiProess/test.cpp	/^pid_t CreateProcess(PROCESS child, void *pContext)$/;"	f
+MyChild	GdbMultiProess/test.cpp	/^void MyChild(void *pContext)$/;"	f
+PROCESS	GdbMultiProess/test.cpp	/^typedef void (*PROCESS)(void *pContext);$/;"	t	file:
+TEST	gtest/test/CAdderTester.cpp	/^TEST(CAdder, Add)$/;"	f
+TEST	gtest/test/CAdderTester.cpp	/^TEST(CAdder, AddTwo)$/;"	f
+m_LeftPod	gtest/MyProject/CAdder.h	/^    int m_LeftPod;$/;"	m	class:CAdder
+m_LeftPod	make/CAdder.h	/^    int m_LeftPod;$/;"	m	class:CAdder
+m_RightPod	gtest/MyProject/CAdder.h	/^    int m_RightPod;$/;"	m	class:CAdder
+m_RightPod	make/CAdder.h	/^    int m_RightPod;$/;"	m	class:CAdder
+main	GdbMultiProess/test.cpp	/^int main()$/;"	f
+main	GdbMultiThread/test.cpp	/^int main()$/;"	f
+main	experiment.cpp	/^int main() {$/;"	f
+main	gtest/test/main.cpp	/^int main(int argc, char* argv[])$/;"	f
+main	make/Adder.cpp	/^int main()$/;"	f
+sayHello	experiment.cpp	/^void sayHello() {$/;"	f
+thread	GdbMultiThread/test.cpp	/^void *thread(void *arg)$/;"	f
+~CAdder	gtest/MyProject/CAdder.cpp	/^CAdder::~CAdder()$/;"	f	class:CAdder
+~CAdder	make/CAdder.cpp	/^CAdder::~CAdder()$/;"	f	class:CAdder
